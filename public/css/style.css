@@ -1,0 +1,11 @@
+.sampul {
+    width: 70px;
+}
+
+.table > thead > tr > * {
+    text-align: center;
+}
+
+.table > tbody > tr > * {
+    vertical-align: middle;
+}
